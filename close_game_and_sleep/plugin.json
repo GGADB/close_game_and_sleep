@@ -1,0 +1,20 @@
+{
+  "id": "close_game_and_sleep",
+  "name": "关闭游戏并睡眠",
+  "summary": "一条龙收尾任务：关闭绝区零并让电脑进入睡眠。默认排在任务列表最后，每次一条龙都会执行到它。",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "author": {
+    "name": "GGADB",
+    "url": "https://github.com/GGADB"
+  },
+  "homepage": "https://github.com/GGADB/close_game_and_sleep",
+  "risk": [
+    "process"
+  ],
+  "compatibility": {
+    "minAppVersion": "0.0.0",
+    "minCoreApiVersion": 1,
+    "python": ">=3.11"
+  }
+}
